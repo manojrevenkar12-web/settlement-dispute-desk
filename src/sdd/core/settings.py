@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import hashlib
+import os
 from dataclasses import dataclass
 from functools import cache
 from pathlib import Path
@@ -10,7 +11,8 @@ from typing import Any
 
 import yaml
 
-ROOT = Path(__file__).resolve().parents[3]
+# A source checkout finds config/ next to src/; an installed package (the Docker image) sets SDD_ROOT.
+ROOT = Path(os.environ.get("SDD_ROOT") or Path(__file__).resolve().parents[3])
 CONFIG = ROOT / "config"
 
 
