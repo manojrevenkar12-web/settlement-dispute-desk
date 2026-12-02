@@ -1,0 +1,39 @@
+# Simulated sports-data operation. Every rate here is an assumption, stated so it can be argued with.
+weeks: 12
+matches_per_week:
+  football: 70
+  tennis: 40
+  basketball: 30
+operators: 36
+operator_market_share: 0.55        # chance an operator offers a given market on a given match
+settlement_delay_min: 15           # operators auto-settle this long after the final whistle
+football:
+  goal_rate_per_team: 1.35
+  own_goal_share: 0.07
+  extra_time_share: 0.08           # cup ties that go to extra time
+  corner_rate_per_team: 5.0
+  yellow_rate_per_team: 1.8
+  squad_dnp_share: 0.18            # named in markets but did not play
+tennis:
+  retirement_before_set1: 0.015
+basketball:
+  overtime_share: 0.06
+  dnp_share: 0.08
+feed:
+  error_rate:                      # chance the live feed records a stat wrongly
+    scorer: 0.025
+    corners: 0.03
+    card: 0.02
+    points: 0.03
+    set1: 0.004
+    played: 0.01
+    goal_period: 0.015             # extra-time goal logged as regulation, or the reverse
+  corrected_share: 0.7             # share of errors the feed later corrects
+  correction_delay_median_min: 25
+tickets:
+  per_affected_operator: 0.75      # chance an operator whose settlement was wrong raises a ticket
+  rule_question_rate: 0.004        # per offered market: operator disputes a correct settlement
+  bettor_dispute_rate: 0.0015      # per offered market: a bettor complaint passed on, nothing wrong
+  unparseable_share: 0.12          # ticket names the match in a way the parser cannot read
+  injection_share: 0.02            # ticket text tries to instruct the model
+  languages: {en: 0.7, de: 0.12, es: 0.1, it: 0.08}

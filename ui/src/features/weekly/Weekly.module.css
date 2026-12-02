@@ -1,0 +1,12 @@
+.wrap { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(19rem, 100%), 1fr)); gap: var(--space-5); }
+.fig { margin: 0; display: grid; gap: var(--space-2); }
+.fig figcaption { font-family: var(--font-display); font-weight: 600; font-size: var(--step-1); }
+.grid { stroke: var(--rule); }
+.tick { fill: var(--ink-3); font-size: 11px; font-family: var(--font-body); }
+.line { fill: none; stroke: var(--desk); stroke-width: 2.5; }
+.dashed { fill: none; stroke: var(--card-red); stroke-width: 2; stroke-dasharray: 5 3; }
+.muted { fill: none; stroke: var(--rule-strong); stroke-width: 2; }
+.legend { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-4); font-size: 13px; color: var(--ink-2); }
+.legend li { display: inline-flex; align-items: center; gap: 6px; }
+.drift { stroke: var(--card-yellow); stroke-width: 3; }
+.driftLabel { fill: var(--ink-2); font-size: 11px; }

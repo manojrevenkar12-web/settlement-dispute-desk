@@ -1,0 +1,7 @@
+ui
+tests
+docs
+data
+.git
+results/dev.json
+**/__pycache__

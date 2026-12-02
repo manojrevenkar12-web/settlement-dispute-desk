@@ -1,0 +1,47 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: settlement-dispute-desk
+  labels: { app: settlement-dispute-desk }
+spec:
+  replicas: 2
+  selector: { matchLabels: { app: settlement-dispute-desk } }
+  template:
+    metadata:
+      labels: { app: settlement-dispute-desk }
+      annotations: { prometheus.io/scrape: "true", prometheus.io/port: "8860", prometheus.io/path: /metrics }
+    spec:
+      securityContext: { runAsNonRoot: true }
+      containers:
+        - name: api
+          image: ghcr.io/manojrevenkar12-web/settlement-dispute-desk:latest
+          ports: [{ containerPort: 8860 }]
+          env:
+            - name: ANTHROPIC_API_KEY
+              valueFrom: { secretKeyRef: { name: model-keys, key: anthropic, optional: true } }
+          resources: { requests: { cpu: 250m, memory: 512Mi }, limits: { cpu: "1", memory: 1Gi } }
+          readinessProbe: { httpGet: { path: /healthz, port: 8860 }, periodSeconds: 10 }
+          livenessProbe: { httpGet: { path: /healthz, port: 8860 }, initialDelaySeconds: 20, periodSeconds: 20 }
+          securityContext: { allowPrivilegeEscalation: false }
+---
+apiVersion: v1
+kind: Service
+metadata: { name: settlement-dispute-desk }
+spec:
+  selector: { app: settlement-dispute-desk }
+  ports: [{ port: 80, targetPort: 8860 }]
+---
+apiVersion: batch/v1
+kind: CronJob
+metadata: { name: settlement-desk-regression-suite }
+spec:
+  schedule: "0 5 * * *"
+  jobTemplate:
+    spec:
+      template:
+        spec:
+          restartPolicy: Never
+          containers:
+            - name: suite
+              image: ghcr.io/manojrevenkar12-web/settlement-dispute-desk:latest
+              command: ["sdd", "suite"]

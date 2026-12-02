@@ -1,0 +1,5 @@
+changes:
+  - {id: AC-1, title: Prompt that quotes the rulebook for own goals and extra time, model: workhorse-v2-prompt-b, samples: 3}
+  - {id: AC-2, title: Switch to a cheaper small model, model: small-fast, samples: 3}
+  - {id: AC-3, title: Upgrade to a frontier model, model: frontier, samples: 3}
+  - {id: AC-4, title: One sample instead of three, model: workhorse-v2, samples: 1}

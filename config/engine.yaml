@@ -1,0 +1,35 @@
+production: {model: workhorse-v2, samples: 3}
+drift:
+  week: 9                          # the provider silently updates the production model
+  model: workhorse-v2-provider-update
+monitoring:
+  window_incidents: 150
+  baseline_weeks: 2                # rates learned during shadow weeks
+  sigmas: 4                        # alert when a window rate exceeds baseline + 4 binomial standard errors
+gate:
+  target_wrong: 0.02
+  delta: 0.05
+  min_labels: 150
+  shadow_weeks: 2
+  qa_sample: 0.1
+people:
+  support_hours_per_week: 150      # support desk capacity for this queue
+  data_ops_hours_per_week: 40
+  hourly_cost_eur: 55
+  minutes:
+    ticket_manual: 22              # read ticket, find match, check feed history and report, reply
+    incident_manual: 28            # same, once per merged incident
+    reply_from_template: 2
+    triage_unparsed: 4
+    review_prepared: 5             # check an agent-prepared incident file
+    review_partial: 12             # prepared file with fields to settle by hand
+    data_fix_manual: 30
+    data_fix_prepared: 8
+    qa: 10
+  errors:                          # per investigation by a person
+    stale_feed: 0.04
+    rule_misapplied: 0.02
+    report_misread: 0.015
+    hard_misread: 0.08
+    catch_agent_error: 0.7
+monitor_rollback: true

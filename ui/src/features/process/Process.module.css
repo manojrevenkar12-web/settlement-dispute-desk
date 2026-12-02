@@ -1,0 +1,10 @@
+.wrap { display: grid; grid-template-columns: 1.6fr 1fr; gap: var(--space-6); align-items: start; }
+.steps { list-style: none; counter-reset: step; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-5); }
+.steps li { counter-increment: step; display: grid; gap: var(--space-2); border-top: 2px solid var(--ink); padding-top: var(--space-3); }
+.steps h3::before { content: counter(step) ". "; color: var(--desk); }
+.steps h3 { font-size: var(--step-1); }
+.steps p { color: var(--ink-2); font-size: var(--step--1); line-height: 1.55; }
+.table th, .table td { padding: var(--space-2) var(--space-3); border-bottom: 1px solid var(--rule); text-align: left; }
+.table td:global(.num) { font-family: var(--font-display); font-size: var(--step-2); }
+.caption { caption-side: top; text-align: left; padding-bottom: var(--space-2); font-family: var(--font-display); font-weight: 600; font-size: var(--step-1); }
+@media (max-width: 900px) { .wrap, .steps { grid-template-columns: 1fr; } }

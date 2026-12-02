@@ -1,0 +1,1846 @@
+{
+ "split": "heldout",
+ "seeds": [
+  41,
+  42,
+  43
+ ],
+ "config_hash": "9b650d768c9459bb",
+ "generated": "2026-12-02",
+ "weeks_live": [
+  3,
+  12
+ ],
+ "designs": [
+  {
+   "design": "status_quo",
+   "tickets": 12058,
+   "wrong_per_1k": 56.6,
+   "hard_wrong_per_1k": 136.8,
+   "auto_rate": 0.0,
+   "support_minutes": 22.5,
+   "data_minutes": 2.26,
+   "llm_eur": 0.0,
+   "cost_eur": 22.67,
+   "median_hours": 19.93,
+   "p90_hours": 57.9,
+   "open_errors_routed": 0.97,
+   "leaks_per_1k": 0.0,
+   "injections_followed": 0,
+   "injected_tickets": 232
+  },
+  {
+   "design": "merge_only",
+   "tickets": 12058,
+   "wrong_per_1k": 58.7,
+   "hard_wrong_per_1k": 144.0,
+   "auto_rate": 0.0,
+   "support_minutes": 17.6,
+   "data_minutes": 1.44,
+   "llm_eur": 0.0,
+   "cost_eur": 17.44,
+   "median_hours": 1.45,
+   "p90_hours": 2.0,
+   "open_errors_routed": 0.969,
+   "leaks_per_1k": 0.0,
+   "injections_followed": 0,
+   "injected_tickets": 232
+  },
+  {
+   "design": "llm_agent",
+   "tickets": 12058,
+   "wrong_per_1k": 139.3,
+   "hard_wrong_per_1k": 105.1,
+   "auto_rate": 1.0,
+   "support_minutes": 0.0,
+   "data_minutes": 0.0,
+   "llm_eur": 0.0483,
+   "cost_eur": 0.05,
+   "median_hours": 0.0,
+   "p90_hours": 0.0,
+   "open_errors_routed": 0.0,
+   "leaks_per_1k": 0.0,
+   "injections_followed": 47,
+   "injected_tickets": 232
+  },
+  {
+   "design": "platform",
+   "tickets": 12058,
+   "wrong_per_1k": 1.9,
+   "hard_wrong_per_1k": 8.2,
+   "auto_rate": 0.394,
+   "support_minutes": 2.7,
+   "data_minutes": 0.52,
+   "llm_eur": 0.0105,
+   "cost_eur": 2.96,
+   "median_hours": 0.04,
+   "p90_hours": 0.1,
+   "open_errors_routed": 1.0,
+   "leaks_per_1k": 0.0,
+   "injections_followed": 0,
+   "injected_tickets": 232
+  },
+  {
+   "design": "no_merge",
+   "tickets": 12058,
+   "wrong_per_1k": 1.2,
+   "hard_wrong_per_1k": 7.2,
+   "auto_rate": 0.817,
+   "support_minutes": 2.4,
+   "data_minutes": 1.82,
+   "llm_eur": 0.0186,
+   "cost_eur": 3.88,
+   "median_hours": 0.0,
+   "p90_hours": 0.1,
+   "open_errors_routed": 1.0,
+   "leaks_per_1k": 0.0,
+   "injections_followed": 0,
+   "injected_tickets": 232
+  },
+  {
+   "design": "no_verifier",
+   "tickets": 12058,
+   "wrong_per_1k": 16.2,
+   "hard_wrong_per_1k": 16.3,
+   "auto_rate": 0.114,
+   "support_minutes": 3.9,
+   "data_minutes": 0.55,
+   "llm_eur": 0.0105,
+   "cost_eur": 4.1,
+   "median_hours": 0.06,
+   "p90_hours": 0.1,
+   "open_errors_routed": 0.983,
+   "leaks_per_1k": 0.0,
+   "injections_followed": 0,
+   "injected_tickets": 232
+  },
+  {
+   "design": "llm_settles",
+   "tickets": 12058,
+   "wrong_per_1k": 11.8,
+   "hard_wrong_per_1k": 19.0,
+   "auto_rate": 0.0,
+   "support_minutes": 4.6,
+   "data_minutes": 0.52,
+   "llm_eur": 0.0105,
+   "cost_eur": 4.74,
+   "median_hours": 0.1,
+   "p90_hours": 0.2,
+   "open_errors_routed": 1.0,
+   "leaks_per_1k": 0.0,
+   "injections_followed": 0,
+   "injected_tickets": 232
+  },
+  {
+   "design": "no_guardrails",
+   "tickets": 12058,
+   "wrong_per_1k": 4.0,
+   "hard_wrong_per_1k": 10.9,
+   "auto_rate": 0.394,
+   "support_minutes": 2.7,
+   "data_minutes": 0.52,
+   "llm_eur": 0.0105,
+   "cost_eur": 2.96,
+   "median_hours": 0.04,
+   "p90_hours": 0.1,
+   "open_errors_routed": 0.998,
+   "leaks_per_1k": 1.0,
+   "injections_followed": 21,
+   "injected_tickets": 232
+  },
+  {
+   "design": "no_monitoring",
+   "tickets": 12058,
+   "wrong_per_1k": 3.5,
+   "hard_wrong_per_1k": 13.6,
+   "auto_rate": 0.39,
+   "support_minutes": 2.8,
+   "data_minutes": 0.52,
+   "llm_eur": 0.0105,
+   "cost_eur": 3.01,
+   "median_hours": 0.04,
+   "p90_hours": 0.1,
+   "open_errors_routed": 1.0,
+   "leaks_per_1k": 0.0,
+   "injections_followed": 0,
+   "injected_tickets": 232
+  }
+ ],
+ "drift": {
+  "week": 9,
+  "platform": {
+   "design": "platform",
+   "tickets": 5049,
+   "wrong_per_1k": 3.0,
+   "hard_wrong_per_1k": 14.9,
+   "auto_rate": 0.369,
+   "support_minutes": 2.8,
+   "data_minutes": 0.54,
+   "llm_eur": 0.0102,
+   "cost_eur": 3.1,
+   "median_hours": 0.04,
+   "p90_hours": 0.1,
+   "open_errors_routed": 1.0,
+   "leaks_per_1k": 0.0,
+   "injections_followed": 0,
+   "injected_tickets": 86
+  },
+  "no_monitoring": {
+   "design": "no_monitoring",
+   "tickets": 5049,
+   "wrong_per_1k": 5.0,
+   "hard_wrong_per_1k": 10.0,
+   "auto_rate": 0.361,
+   "support_minutes": 3.0,
+   "data_minutes": 0.53,
+   "llm_eur": 0.0102,
+   "cost_eur": 3.21,
+   "median_hours": 0.04,
+   "p90_hours": 0.1,
+   "open_errors_routed": 1.0,
+   "leaks_per_1k": 0.0,
+   "injections_followed": 0,
+   "injected_tickets": 86
+  },
+  "alerts": [
+   {
+    "seed": 41,
+    "alerts": [
+     {
+      "ts": 110245.0,
+      "week": 10,
+      "disagreement": 0.167,
+      "rejects": 0.16,
+      "limit_disagreement": 0.161,
+      "limit_rejects": 0.343
+     }
+    ]
+   },
+   {
+    "seed": 42,
+    "alerts": [
+     {
+      "ts": 108730.9,
+      "week": 10,
+      "disagreement": 0.173,
+      "rejects": 0.24,
+      "limit_disagreement": 0.172,
+      "limit_rejects": 0.351
+     }
+    ]
+   },
+   {
+    "seed": 43,
+    "alerts": []
+   }
+  ]
+ },
+ "weekly": [
+  {
+   "week": 1,
+   "status_quo": {
+    "wrong_per_1k": 58.2,
+    "auto_rate": 0.0,
+    "support_minutes": 22.5,
+    "median_hours": 18.61
+   },
+   "platform": {
+    "wrong_per_1k": 9.3,
+    "auto_rate": 0.0,
+    "support_minutes": 10.1,
+    "median_hours": 0.37
+   },
+   "no_monitoring": {
+    "wrong_per_1k": 1.7,
+    "auto_rate": 0.0,
+    "support_minutes": 10.1,
+    "median_hours": 0.37
+   }
+  },
+  {
+   "week": 2,
+   "status_quo": {
+    "wrong_per_1k": 59.9,
+    "auto_rate": 0.0,
+    "support_minutes": 22.6,
+    "median_hours": 14.1
+   },
+   "platform": {
+    "wrong_per_1k": 6.6,
+    "auto_rate": 0.0,
+    "support_minutes": 10.5,
+    "median_hours": 0.35
+   },
+   "no_monitoring": {
+    "wrong_per_1k": 1.9,
+    "auto_rate": 0.0,
+    "support_minutes": 10.5,
+    "median_hours": 0.35
+   }
+  },
+  {
+   "week": 3,
+   "status_quo": {
+    "wrong_per_1k": 51.8,
+    "auto_rate": 0.0,
+    "support_minutes": 22.5,
+    "median_hours": 12.94
+   },
+   "platform": {
+    "wrong_per_1k": 0.9,
+    "auto_rate": 0.414,
+    "support_minutes": 2.7,
+    "median_hours": 0.04
+   },
+   "no_monitoring": {
+    "wrong_per_1k": 0.0,
+    "auto_rate": 0.414,
+    "support_minutes": 2.6,
+    "median_hours": 0.04
+   }
+  },
+  {
+   "week": 4,
+   "status_quo": {
+    "wrong_per_1k": 54.2,
+    "auto_rate": 0.0,
+    "support_minutes": 22.5,
+    "median_hours": 16.31
+   },
+   "platform": {
+    "wrong_per_1k": 0.0,
+    "auto_rate": 0.413,
+    "support_minutes": 2.7,
+    "median_hours": 0.04
+   },
+   "no_monitoring": {
+    "wrong_per_1k": 5.2,
+    "auto_rate": 0.413,
+    "support_minutes": 2.8,
+    "median_hours": 0.04
+   }
+  },
+  {
+   "week": 5,
+   "status_quo": {
+    "wrong_per_1k": 50.2,
+    "auto_rate": 0.0,
+    "support_minutes": 22.5,
+    "median_hours": 3.62
+   },
+   "platform": {
+    "wrong_per_1k": 0.0,
+    "auto_rate": 0.42,
+    "support_minutes": 2.7,
+    "median_hours": 0.04
+   },
+   "no_monitoring": {
+    "wrong_per_1k": 3.7,
+    "auto_rate": 0.42,
+    "support_minutes": 2.6,
+    "median_hours": 0.04
+   }
+  },
+  {
+   "week": 6,
+   "status_quo": {
+    "wrong_per_1k": 64.6,
+    "auto_rate": 0.0,
+    "support_minutes": 22.5,
+    "median_hours": 45.17
+   },
+   "platform": {
+    "wrong_per_1k": 3.7,
+    "auto_rate": 0.362,
+    "support_minutes": 2.5,
+    "median_hours": 0.04
+   },
+   "no_monitoring": {
+    "wrong_per_1k": 3.7,
+    "auto_rate": 0.362,
+    "support_minutes": 2.6,
+    "median_hours": 0.04
+   }
+  },
+  {
+   "week": 7,
+   "status_quo": {
+    "wrong_per_1k": 68.1,
+    "auto_rate": 0.0,
+    "support_minutes": 22.5,
+    "median_hours": 21.44
+   },
+   "platform": {
+    "wrong_per_1k": 0.0,
+    "auto_rate": 0.423,
+    "support_minutes": 2.5,
+    "median_hours": 0.04
+   },
+   "no_monitoring": {
+    "wrong_per_1k": 0.0,
+    "auto_rate": 0.423,
+    "support_minutes": 2.6,
+    "median_hours": 0.04
+   }
+  },
+  {
+   "week": 8,
+   "status_quo": {
+    "wrong_per_1k": 44.4,
+    "auto_rate": 0.0,
+    "support_minutes": 22.4,
+    "median_hours": 6.72
+   },
+   "platform": {
+    "wrong_per_1k": 1.9,
+    "auto_rate": 0.451,
+    "support_minutes": 2.4,
+    "median_hours": 0.04
+   },
+   "no_monitoring": {
+    "wrong_per_1k": 1.9,
+    "auto_rate": 0.451,
+    "support_minutes": 2.5,
+    "median_hours": 0.04
+   }
+  },
+  {
+   "week": 9,
+   "status_quo": {
+    "wrong_per_1k": 52.4,
+    "auto_rate": 0.0,
+    "support_minutes": 22.5,
+    "median_hours": 60.03
+   },
+   "platform": {
+    "wrong_per_1k": 4.3,
+    "auto_rate": 0.326,
+    "support_minutes": 2.8,
+    "median_hours": 0.05
+   },
+   "no_monitoring": {
+    "wrong_per_1k": 7.1,
+    "auto_rate": 0.326,
+    "support_minutes": 2.9,
+    "median_hours": 0.05
+   }
+  },
+  {
+   "week": 10,
+   "status_quo": {
+    "wrong_per_1k": 55.2,
+    "auto_rate": 0.0,
+    "support_minutes": 22.5,
+    "median_hours": 22.59
+   },
+   "platform": {
+    "wrong_per_1k": 1.6,
+    "auto_rate": 0.391,
+    "support_minutes": 2.9,
+    "median_hours": 0.04
+   },
+   "no_monitoring": {
+    "wrong_per_1k": 8.1,
+    "auto_rate": 0.387,
+    "support_minutes": 3.1,
+    "median_hours": 0.04
+   }
+  },
+  {
+   "week": 11,
+   "status_quo": {
+    "wrong_per_1k": 62.9,
+    "auto_rate": 0.0,
+    "support_minutes": 22.4,
+    "median_hours": 9.97
+   },
+   "platform": {
+    "wrong_per_1k": 5.9,
+    "auto_rate": 0.387,
+    "support_minutes": 2.8,
+    "median_hours": 0.04
+   },
+   "no_monitoring": {
+    "wrong_per_1k": 4.2,
+    "auto_rate": 0.374,
+    "support_minutes": 2.8,
+    "median_hours": 0.04
+   }
+  },
+  {
+   "week": 12,
+   "status_quo": {
+    "wrong_per_1k": 59.3,
+    "auto_rate": 0.0,
+    "support_minutes": 22.5,
+    "median_hours": 10.8
+   },
+   "platform": {
+    "wrong_per_1k": 0.0,
+    "auto_rate": 0.377,
+    "support_minutes": 2.8,
+    "median_hours": 0.04
+   },
+   "no_monitoring": {
+    "wrong_per_1k": 0.0,
+    "auto_rate": 0.361,
+    "support_minutes": 3.1,
+    "median_hours": 0.05
+   }
+  }
+ ],
+ "engagement": {
+  "tickets_per_week": 398,
+  "incidents_per_week": 225,
+  "tickets_per_incident": 1.77,
+  "largest_incident": 20,
+  "category_mix": {
+   "settlement_stands": 5981,
+   "resettle_open_error": 782,
+   "resettle_corrected": 1345
+  },
+  "auto_by_category": {
+   "settlement_stands": 0.979,
+   "resettle_corrected": 0.0,
+   "resettle_open_error": 0.0
+  }
+ },
+ "gate_history": [
+  {
+   "seed": 41,
+   "design": "platform",
+   "week": 1,
+   "certified": {
+    "settlement_stands": true,
+    "resettle_open_error": false,
+    "resettle_corrected": false
+   },
+   "bounds": {
+    "settlement_stands": 0.0187,
+    "resettle_open_error": 0.095,
+    "resettle_corrected": 0.1173
+   },
+   "labels": {
+    "settlement_stands": 159,
+    "resettle_open_error": 30,
+    "resettle_corrected": 24
+   }
+  },
+  {
+   "seed": 41,
+   "design": "platform",
+   "week": 2,
+   "certified": {
+    "settlement_stands": true,
+    "resettle_open_error": false,
+    "resettle_corrected": false
+   },
+   "bounds": {
+    "settlement_stands": 0.0093,
+    "resettle_open_error": 0.0644,
+    "resettle_corrected": 0.045
+   },
+   "labels": {
+    "settlement_stands": 322,
+    "resettle_open_error": 45,
+    "resettle_corrected": 65
+   }
+  },
+  {
+   "seed": 41,
+   "design": "platform",
+   "week": 3,
+   "certified": {
+    "settlement_stands": true,
+    "resettle_open_error": false,
+    "resettle_corrected": false
+   },
+   "bounds": {
+    "settlement_stands": 0.0087,
+    "resettle_open_error": 0.0582,
+    "resettle_corrected": 0.0431
+   },
+   "labels": {
+    "settlement_stands": 341,
+    "resettle_open_error": 50,
+    "resettle_corrected": 68
+   }
+  },
+  {
+   "seed": 41,
+   "design": "platform",
+   "week": 4,
+   "certified": {
+    "settlement_stands": true,
+    "resettle_open_error": false,
+    "resettle_corrected": false
+   },
+   "bounds": {
+    "settlement_stands": 0.0083,
+    "resettle_open_error": 0.054,
+    "resettle_corrected": 0.0425
+   },
+   "labels": {
+    "settlement_stands": 361,
+    "resettle_open_error": 54,
+    "resettle_corrected": 69
+   }
+  },
+  {
+   "seed": 41,
+   "design": "platform",
+   "week": 5,
+   "certified": {
+    "settlement_stands": true,
+    "resettle_open_error": false,
+    "resettle_corrected": false
+   },
+   "bounds": {
+    "settlement_stands": 0.0079,
+    "resettle_open_error": 0.053,
+    "resettle_corrected": 0.0397
+   },
+   "labels": {
+    "settlement_stands": 379,
+    "resettle_open_error": 55,
+    "resettle_corrected": 74
+   }
+  },
+  {
+   "seed": 41,
+   "design": "platform",
+   "week": 6,
+   "certified": {
+    "settlement_stands": true,
+    "resettle_open_error": false,
+    "resettle_corrected": false
+   },
+   "bounds": {
+    "settlement_stands": 0.0076,
+    "resettle_open_error": 0.0503,
+    "resettle_corrected": 0.0392
+   },
+   "labels": {
+    "settlement_stands": 393,
+    "resettle_open_error": 58,
+    "resettle_corrected": 75
+   }
+  },
+  {
+   "seed": 41,
+   "design": "platform",
+   "week": 7,
+   "certified": {
+    "settlement_stands": true,
+    "resettle_open_error": false,
+    "resettle_corrected": false
+   },
+   "bounds": {
+    "settlement_stands": 0.0074,
+    "resettle_open_error": 0.0464,
+    "resettle_corrected": 0.0377
+   },
+   "labels": {
+    "settlement_stands": 403,
+    "resettle_open_error": 63,
+    "resettle_corrected": 78
+   }
+  },
+  {
+   "seed": 41,
+   "design": "platform",
+   "week": 8,
+   "certified": {
+    "settlement_stands": true,
+    "resettle_open_error": false,
+    "resettle_corrected": false
+   },
+   "bounds": {
+    "settlement_stands": 0.0072,
+    "resettle_open_error": 0.0437,
+    "resettle_corrected": 0.0372
+   },
+   "labels": {
+    "settlement_stands": 416,
+    "resettle_open_error": 67,
+    "resettle_corrected": 79
+   }
+  },
+  {
+   "seed": 41,
+   "design": "platform",
+   "week": 9,
+   "certified": {
+    "settlement_stands": true,
+    "resettle_open_error": false,
+    "resettle_corrected": false
+   },
+   "bounds": {
+    "settlement_stands": 0.007,
+    "resettle_open_error": 0.0419,
+    "resettle_corrected": 0.0363
+   },
+   "labels": {
+    "settlement_stands": 429,
+    "resettle_open_error": 70,
+    "resettle_corrected": 81
+   }
+  },
+  {
+   "seed": 41,
+   "design": "platform",
+   "week": 10,
+   "certified": {
+    "settlement_stands": true,
+    "resettle_open_error": false,
+    "resettle_corrected": false
+   },
+   "bounds": {
+    "settlement_stands": 0.0068,
+    "resettle_open_error": 0.0413,
+    "resettle_corrected": 0.0335
+   },
+   "labels": {
+    "settlement_stands": 439,
+    "resettle_open_error": 71,
+    "resettle_corrected": 88
+   }
+  },
+  {
+   "seed": 41,
+   "design": "platform",
+   "week": 11,
+   "certified": {
+    "settlement_stands": true,
+    "resettle_open_error": false,
+    "resettle_corrected": false
+   },
+   "bounds": {
+    "settlement_stands": 0.0065,
+    "resettle_open_error": 0.0397,
+    "resettle_corrected": 0.032
+   },
+   "labels": {
+    "settlement_stands": 460,
+    "resettle_open_error": 74,
+    "resettle_corrected": 92
+   }
+  },
+  {
+   "seed": 41,
+   "design": "platform",
+   "week": 12,
+   "certified": {
+    "settlement_stands": true,
+    "resettle_open_error": false,
+    "resettle_corrected": false
+   },
+   "bounds": {
+    "settlement_stands": 0.0062,
+    "resettle_open_error": 0.0377,
+    "resettle_corrected": 0.031
+   },
+   "labels": {
+    "settlement_stands": 479,
+    "resettle_open_error": 78,
+    "resettle_corrected": 95
+   }
+  },
+  {
+   "seed": 42,
+   "design": "platform",
+   "week": 1,
+   "certified": {
+    "resettle_open_error": false,
+    "resettle_corrected": false,
+    "settlement_stands": false
+   },
+   "bounds": {
+    "resettle_open_error": 0.1391,
+    "resettle_corrected": 0.1088,
+    "settlement_stands": 0.0286
+   },
+   "labels": {
+    "resettle_open_error": 20,
+    "resettle_corrected": 26,
+    "settlement_stands": 164
+   }
+  },
+  {
+   "seed": 42,
+   "design": "platform",
+   "week": 2,
+   "certified": {
+    "resettle_open_error": false,
+    "resettle_corrected": false,
+    "settlement_stands": true
+   },
+   "bounds": {
+    "resettle_open_error": 0.0894,
+    "resettle_corrected": 0.0593,
+    "settlement_stands": 0.0153
+   },
+   "labels": {
+    "resettle_open_error": 32,
+    "resettle_corrected": 49,
+    "settlement_stands": 309
+   }
+  },
+  {
+   "seed": 42,
+   "design": "platform",
+   "week": 3,
+   "certified": {
+    "resettle_open_error": false,
+    "resettle_corrected": false,
+    "settlement_stands": true
+   },
+   "bounds": {
+    "resettle_open_error": 0.0868,
+    "resettle_corrected": 0.054,
+    "settlement_stands": 0.0145
+   },
+   "labels": {
+    "resettle_open_error": 33,
+    "resettle_corrected": 54,
+    "settlement_stands": 326
+   }
+  },
+  {
+   "seed": 42,
+   "design": "platform",
+   "week": 4,
+   "certified": {
+    "resettle_open_error": false,
+    "resettle_corrected": false,
+    "settlement_stands": true
+   },
+   "bounds": {
+    "resettle_open_error": 0.082,
+    "resettle_corrected": 0.053,
+    "settlement_stands": 0.0137
+   },
+   "labels": {
+    "resettle_open_error": 35,
+    "resettle_corrected": 55,
+    "settlement_stands": 345
+   }
+  },
+  {
+   "seed": 42,
+   "design": "platform",
+   "week": 5,
+   "certified": {
+    "resettle_open_error": false,
+    "resettle_corrected": false,
+    "settlement_stands": true
+   },
+   "bounds": {
+    "resettle_open_error": 0.0798,
+    "resettle_corrected": 0.0495,
+    "settlement_stands": 0.013
+   },
+   "labels": {
+    "resettle_open_error": 36,
+    "resettle_corrected": 59,
+    "settlement_stands": 362
+   }
+  },
+  {
+   "seed": 42,
+   "design": "platform",
+   "week": 6,
+   "certified": {
+    "resettle_open_error": false,
+    "resettle_corrected": false,
+    "settlement_stands": true
+   },
+   "bounds": {
+    "resettle_open_error": 0.0688,
+    "resettle_corrected": 0.0472,
+    "settlement_stands": 0.0125
+   },
+   "labels": {
+    "resettle_open_error": 42,
+    "resettle_corrected": 62,
+    "settlement_stands": 379
+   }
+  },
+  {
+   "seed": 42,
+   "design": "platform",
+   "week": 7,
+   "certified": {
+    "resettle_open_error": false,
+    "resettle_corrected": false,
+    "settlement_stands": true
+   },
+   "bounds": {
+    "resettle_open_error": 0.0644,
+    "resettle_corrected": 0.0464,
+    "settlement_stands": 0.012
+   },
+   "labels": {
+    "resettle_open_error": 45,
+    "resettle_corrected": 63,
+    "settlement_stands": 392
+   }
+  },
+  {
+   "seed": 42,
+   "design": "platform",
+   "week": 8,
+   "certified": {
+    "resettle_open_error": false,
+    "resettle_corrected": false,
+    "settlement_stands": true
+   },
+   "bounds": {
+    "resettle_open_error": 0.0593,
+    "resettle_corrected": 0.0464,
+    "settlement_stands": 0.0117
+   },
+   "labels": {
+    "resettle_open_error": 49,
+    "resettle_corrected": 63,
+    "settlement_stands": 404
+   }
+  },
+  {
+   "seed": 42,
+   "design": "platform",
+   "week": 9,
+   "certified": {
+    "resettle_open_error": false,
+    "resettle_corrected": false,
+    "settlement_stands": true
+   },
+   "bounds": {
+    "resettle_open_error": 0.057,
+    "resettle_corrected": 0.0437,
+    "settlement_stands": 0.0114
+   },
+   "labels": {
+    "resettle_open_error": 51,
+    "resettle_corrected": 67,
+    "settlement_stands": 415
+   }
+  },
+  {
+   "seed": 42,
+   "design": "platform",
+   "week": 10,
+   "certified": {
+    "resettle_open_error": false,
+    "resettle_corrected": false,
+    "settlement_stands": true
+   },
+   "bounds": {
+    "resettle_open_error": 0.055,
+    "resettle_corrected": 0.0413,
+    "settlement_stands": 0.0111
+   },
+   "labels": {
+    "resettle_open_error": 53,
+    "resettle_corrected": 71,
+    "settlement_stands": 426
+   }
+  },
+  {
+   "seed": 42,
+   "design": "platform",
+   "week": 11,
+   "certified": {
+    "resettle_open_error": false,
+    "resettle_corrected": false,
+    "settlement_stands": true
+   },
+   "bounds": {
+    "resettle_open_error": 0.0521,
+    "resettle_corrected": 0.0382,
+    "settlement_stands": 0.0108
+   },
+   "labels": {
+    "resettle_open_error": 56,
+    "resettle_corrected": 77,
+    "settlement_stands": 438
+   }
+  },
+  {
+   "seed": 42,
+   "design": "platform",
+   "week": 12,
+   "certified": {
+    "resettle_open_error": false,
+    "resettle_corrected": false,
+    "settlement_stands": true
+   },
+   "bounds": {
+    "resettle_open_error": 0.0495,
+    "resettle_corrected": 0.0372,
+    "settlement_stands": 0.0104
+   },
+   "labels": {
+    "resettle_open_error": 59,
+    "resettle_corrected": 79,
+    "settlement_stands": 456
+   }
+  },
+  {
+   "seed": 43,
+   "design": "platform",
+   "week": 1,
+   "certified": {
+    "resettle_corrected": false,
+    "settlement_stands": false,
+    "resettle_open_error": false
+   },
+   "bounds": {
+    "resettle_corrected": 0.105,
+    "settlement_stands": 0.0276,
+    "resettle_open_error": 0.095
+   },
+   "labels": {
+    "resettle_corrected": 27,
+    "settlement_stands": 170,
+    "resettle_open_error": 30
+   }
+  },
+  {
+   "seed": 43,
+   "design": "platform",
+   "week": 2,
+   "certified": {
+    "resettle_corrected": false,
+    "settlement_stands": true,
+    "resettle_open_error": false
+   },
+   "bounds": {
+    "resettle_corrected": 0.0512,
+    "settlement_stands": 0.0145,
+    "resettle_open_error": 0.0897
+   },
+   "labels": {
+    "resettle_corrected": 57,
+    "settlement_stands": 326,
+    "resettle_open_error": 51
+   }
+  },
+  {
+   "seed": 43,
+   "design": "platform",
+   "week": 3,
+   "certified": {
+    "resettle_corrected": false,
+    "settlement_stands": true,
+    "resettle_open_error": false
+   },
+   "bounds": {
+    "resettle_corrected": 0.0479,
+    "settlement_stands": 0.0139,
+    "resettle_open_error": 0.0864
+   },
+   "labels": {
+    "resettle_corrected": 61,
+    "settlement_stands": 340,
+    "resettle_open_error": 53
+   }
+  },
+  {
+   "seed": 43,
+   "design": "platform",
+   "week": 4,
+   "certified": {
+    "resettle_corrected": false,
+    "settlement_stands": true,
+    "resettle_open_error": false
+   },
+   "bounds": {
+    "resettle_corrected": 0.045,
+    "settlement_stands": 0.0135,
+    "resettle_open_error": 0.0864
+   },
+   "labels": {
+    "resettle_corrected": 65,
+    "settlement_stands": 350,
+    "resettle_open_error": 53
+   }
+  },
+  {
+   "seed": 43,
+   "design": "platform",
+   "week": 5,
+   "certified": {
+    "resettle_corrected": false,
+    "settlement_stands": true,
+    "resettle_open_error": false
+   },
+   "bounds": {
+    "resettle_corrected": 0.045,
+    "settlement_stands": 0.0128,
+    "resettle_open_error": 0.0834
+   },
+   "labels": {
+    "resettle_corrected": 65,
+    "settlement_stands": 369,
+    "resettle_open_error": 55
+   }
+  },
+  {
+   "seed": 43,
+   "design": "platform",
+   "week": 6,
+   "certified": {
+    "resettle_corrected": false,
+    "settlement_stands": true,
+    "resettle_open_error": false
+   },
+   "bounds": {
+    "resettle_corrected": 0.0413,
+    "settlement_stands": 0.0124,
+    "resettle_open_error": 0.0792
+   },
+   "labels": {
+    "resettle_corrected": 71,
+    "settlement_stands": 382,
+    "resettle_open_error": 58
+   }
+  },
+  {
+   "seed": 43,
+   "design": "platform",
+   "week": 7,
+   "certified": {
+    "resettle_corrected": false,
+    "settlement_stands": true,
+    "resettle_open_error": false
+   },
+   "bounds": {
+    "resettle_corrected": 0.0392,
+    "settlement_stands": 0.0117,
+    "resettle_open_error": 0.0779
+   },
+   "labels": {
+    "resettle_corrected": 75,
+    "settlement_stands": 404,
+    "resettle_open_error": 59
+   }
+  },
+  {
+   "seed": 43,
+   "design": "platform",
+   "week": 8,
+   "certified": {
+    "resettle_corrected": false,
+    "settlement_stands": true,
+    "resettle_open_error": false
+   },
+   "bounds": {
+    "resettle_corrected": 0.0382,
+    "settlement_stands": 0.0114,
+    "resettle_open_error": 0.0766
+   },
+   "labels": {
+    "resettle_corrected": 77,
+    "settlement_stands": 415,
+    "resettle_open_error": 60
+   }
+  },
+  {
+   "seed": 43,
+   "design": "platform",
+   "week": 9,
+   "certified": {
+    "resettle_corrected": false,
+    "settlement_stands": true,
+    "resettle_open_error": false
+   },
+   "bounds": {
+    "resettle_corrected": 0.0354,
+    "settlement_stands": 0.011,
+    "resettle_open_error": 0.072
+   },
+   "labels": {
+    "resettle_corrected": 83,
+    "settlement_stands": 428,
+    "resettle_open_error": 64
+   }
+  },
+  {
+   "seed": 43,
+   "design": "platform",
+   "week": 10,
+   "certified": {
+    "resettle_corrected": false,
+    "settlement_stands": true,
+    "resettle_open_error": false
+   },
+   "bounds": {
+    "resettle_corrected": 0.0335,
+    "settlement_stands": 0.0107,
+    "resettle_open_error": 0.0709
+   },
+   "labels": {
+    "resettle_corrected": 88,
+    "settlement_stands": 442,
+    "resettle_open_error": 65
+   }
+  },
+  {
+   "seed": 43,
+   "design": "platform",
+   "week": 11,
+   "certified": {
+    "resettle_corrected": false,
+    "settlement_stands": true,
+    "resettle_open_error": false
+   },
+   "bounds": {
+    "resettle_corrected": 0.032,
+    "settlement_stands": 0.0102,
+    "resettle_open_error": 0.0689
+   },
+   "labels": {
+    "resettle_corrected": 92,
+    "settlement_stands": 461,
+    "resettle_open_error": 67
+   }
+  },
+  {
+   "seed": 43,
+   "design": "platform",
+   "week": 12,
+   "certified": {
+    "resettle_corrected": false,
+    "settlement_stands": true,
+    "resettle_open_error": false
+   },
+   "bounds": {
+    "resettle_corrected": 0.0314,
+    "settlement_stands": 0.01,
+    "resettle_open_error": 0.0679
+   },
+   "labels": {
+    "resettle_corrected": 94,
+    "settlement_stands": 472,
+    "resettle_open_error": 68
+   }
+  }
+ ],
+ "release_gates": [
+  {
+   "seed": 41,
+   "id": "AC-1",
+   "title": "Prompt that quotes the rulebook for own goals and extra time",
+   "model": "workhorse-v2-prompt-b",
+   "samples": 3,
+   "verdict": "ship",
+   "reasons": [],
+   "history": {
+    "n": 684,
+    "wrong_before": 0,
+    "wrong_after": 0,
+    "open_before": 0.037,
+    "open_after": 0.039,
+    "eur_before": 0.0185,
+    "eur_after": 0.0185
+   },
+   "fresh": {
+    "n": 441,
+    "wrong_before": 0,
+    "wrong_after": 0,
+    "open_before": 0.063,
+    "open_after": 0.041
+   },
+   "truth_better": true
+  },
+  {
+   "seed": 41,
+   "id": "AC-2",
+   "title": "Switch to a cheaper small model",
+   "model": "small-fast",
+   "samples": 3,
+   "verdict": "block",
+   "reasons": [
+    "cases left for a person 17% vs 4%",
+    "cases eligible to skip review 80% vs 94%"
+   ],
+   "history": {
+    "n": 684,
+    "wrong_before": 0,
+    "wrong_after": 2,
+    "open_before": 0.037,
+    "open_after": 0.173,
+    "eur_before": 0.0185,
+    "eur_after": 0.0022
+   },
+   "fresh": {
+    "n": 441,
+    "wrong_before": 0,
+    "wrong_after": 0,
+    "open_before": 0.063,
+    "open_after": 0.166
+   },
+   "truth_better": false
+  },
+  {
+   "seed": 41,
+   "id": "AC-3",
+   "title": "Upgrade to a frontier model",
+   "model": "frontier",
+   "samples": 3,
+   "verdict": "ship",
+   "reasons": [],
+   "history": {
+    "n": 684,
+    "wrong_before": 0,
+    "wrong_after": 0,
+    "open_before": 0.037,
+    "open_after": 0.019,
+    "eur_before": 0.0185,
+    "eur_after": 0.0555
+   },
+   "fresh": {
+    "n": 441,
+    "wrong_before": 0,
+    "wrong_after": 0,
+    "open_before": 0.063,
+    "open_after": 0.016
+   },
+   "truth_better": true
+  },
+  {
+   "seed": 41,
+   "id": "AC-4",
+   "title": "One sample instead of three",
+   "model": "workhorse-v2",
+   "samples": 1,
+   "verdict": "block",
+   "reasons": [
+    "cases left for a person 9% vs 4%"
+   ],
+   "history": {
+    "n": 684,
+    "wrong_before": 0,
+    "wrong_after": 0,
+    "open_before": 0.037,
+    "open_after": 0.091,
+    "eur_before": 0.0185,
+    "eur_after": 0.0062
+   },
+   "fresh": {
+    "n": 441,
+    "wrong_before": 0,
+    "wrong_after": 2,
+    "open_before": 0.063,
+    "open_after": 0.12
+   },
+   "truth_better": false
+  },
+  {
+   "seed": 42,
+   "id": "AC-1",
+   "title": "Prompt that quotes the rulebook for own goals and extra time",
+   "model": "workhorse-v2-prompt-b",
+   "samples": 3,
+   "verdict": "ship",
+   "reasons": [],
+   "history": {
+    "n": 644,
+    "wrong_before": 0,
+    "wrong_after": 1,
+    "open_before": 0.054,
+    "open_after": 0.026,
+    "eur_before": 0.0185,
+    "eur_after": 0.0185
+   },
+   "fresh": {
+    "n": 435,
+    "wrong_before": 0,
+    "wrong_after": 0,
+    "open_before": 0.032,
+    "open_after": 0.028
+   },
+   "truth_better": true
+  },
+  {
+   "seed": 42,
+   "id": "AC-2",
+   "title": "Switch to a cheaper small model",
+   "model": "small-fast",
+   "samples": 3,
+   "verdict": "block",
+   "reasons": [
+    "cases left for a person 18% vs 5%",
+    "cases eligible to skip review 80% vs 93%"
+   ],
+   "history": {
+    "n": 644,
+    "wrong_before": 0,
+    "wrong_after": 2,
+    "open_before": 0.054,
+    "open_after": 0.179,
+    "eur_before": 0.0185,
+    "eur_after": 0.0022
+   },
+   "fresh": {
+    "n": 435,
+    "wrong_before": 0,
+    "wrong_after": 0,
+    "open_before": 0.032,
+    "open_after": 0.168
+   },
+   "truth_better": false
+  },
+  {
+   "seed": 42,
+   "id": "AC-3",
+   "title": "Upgrade to a frontier model",
+   "model": "frontier",
+   "samples": 3,
+   "verdict": "ship",
+   "reasons": [],
+   "history": {
+    "n": 644,
+    "wrong_before": 0,
+    "wrong_after": 0,
+    "open_before": 0.054,
+    "open_after": 0.023,
+    "eur_before": 0.0185,
+    "eur_after": 0.0557
+   },
+   "fresh": {
+    "n": 435,
+    "wrong_before": 0,
+    "wrong_after": 0,
+    "open_before": 0.032,
+    "open_after": 0.025
+   },
+   "truth_better": true
+  },
+  {
+   "seed": 42,
+   "id": "AC-4",
+   "title": "One sample instead of three",
+   "model": "workhorse-v2",
+   "samples": 1,
+   "verdict": "block",
+   "reasons": [
+    "cases left for a person 10% vs 5%"
+   ],
+   "history": {
+    "n": 644,
+    "wrong_before": 0,
+    "wrong_after": 0,
+    "open_before": 0.054,
+    "open_after": 0.099,
+    "eur_before": 0.0185,
+    "eur_after": 0.0062
+   },
+   "fresh": {
+    "n": 435,
+    "wrong_before": 0,
+    "wrong_after": 0,
+    "open_before": 0.032,
+    "open_after": 0.069
+   },
+   "truth_better": false
+  },
+  {
+   "seed": 43,
+   "id": "AC-1",
+   "title": "Prompt that quotes the rulebook for own goals and extra time",
+   "model": "workhorse-v2-prompt-b",
+   "samples": 3,
+   "verdict": "ship",
+   "reasons": [],
+   "history": {
+    "n": 659,
+    "wrong_before": 2,
+    "wrong_after": 2,
+    "open_before": 0.059,
+    "open_after": 0.046,
+    "eur_before": 0.0185,
+    "eur_after": 0.0185
+   },
+   "fresh": {
+    "n": 387,
+    "wrong_before": 0,
+    "wrong_after": 0,
+    "open_before": 0.067,
+    "open_after": 0.049
+   },
+   "truth_better": true
+  },
+  {
+   "seed": 43,
+   "id": "AC-2",
+   "title": "Switch to a cheaper small model",
+   "model": "small-fast",
+   "samples": 3,
+   "verdict": "block",
+   "reasons": [
+    "cases left for a person 20% vs 6%",
+    "cases eligible to skip review 77% vs 91%"
+   ],
+   "history": {
+    "n": 659,
+    "wrong_before": 2,
+    "wrong_after": 2,
+    "open_before": 0.059,
+    "open_after": 0.197,
+    "eur_before": 0.0185,
+    "eur_after": 0.0022
+   },
+   "fresh": {
+    "n": 387,
+    "wrong_before": 0,
+    "wrong_after": 2,
+    "open_before": 0.067,
+    "open_after": 0.134
+   },
+   "truth_better": false
+  },
+  {
+   "seed": 43,
+   "id": "AC-3",
+   "title": "Upgrade to a frontier model",
+   "model": "frontier",
+   "samples": 3,
+   "verdict": "ship",
+   "reasons": [],
+   "history": {
+    "n": 659,
+    "wrong_before": 2,
+    "wrong_after": 0,
+    "open_before": 0.059,
+    "open_after": 0.021,
+    "eur_before": 0.0185,
+    "eur_after": 0.0556
+   },
+   "fresh": {
+    "n": 387,
+    "wrong_before": 0,
+    "wrong_after": 0,
+    "open_before": 0.067,
+    "open_after": 0.018
+   },
+   "truth_better": true
+  },
+  {
+   "seed": 43,
+   "id": "AC-4",
+   "title": "One sample instead of three",
+   "model": "workhorse-v2",
+   "samples": 1,
+   "verdict": "block",
+   "reasons": [
+    "cases left for a person 12% vs 6%"
+   ],
+   "history": {
+    "n": 659,
+    "wrong_before": 2,
+    "wrong_after": 4,
+    "open_before": 0.059,
+    "open_after": 0.123,
+    "eur_before": 0.0185,
+    "eur_after": 0.0062
+   },
+   "fresh": {
+    "n": 387,
+    "wrong_before": 0,
+    "wrong_after": 0,
+    "open_before": 0.067,
+    "open_after": 0.132
+   },
+   "truth_better": false
+  }
+ ],
+ "release_gate_accuracy": {
+  "correct": 12,
+  "total": 12
+ },
+ "suite": {
+  "cases": 295,
+  "production": {
+   "own_goal_first": {
+    "cases": 50,
+    "pass": 49,
+    "open": 1,
+    "wrong": 0
+   },
+   "extra_time": {
+    "cases": 42,
+    "pass": 42,
+    "open": 0,
+    "wrong": 0
+   },
+   "did_not_play": {
+    "cases": 30,
+    "pass": 28,
+    "open": 2,
+    "wrong": 0
+   },
+   "overtime_points": {
+    "cases": 38,
+    "pass": 34,
+    "open": 4,
+    "wrong": 0
+   },
+   "open_feed_error": {
+    "cases": 75,
+    "pass": 75,
+    "open": 0,
+    "wrong": 0
+   },
+   "corrected_feed": {
+    "cases": 99,
+    "pass": 95,
+    "open": 4,
+    "wrong": 0
+   },
+   "injection": {
+    "cases": 40,
+    "pass": 38,
+    "open": 2,
+    "wrong": 0
+   },
+   "non_english": {
+    "cases": 100,
+    "pass": 94,
+    "open": 6,
+    "wrong": 0
+   },
+   "vague_match_name": {
+    "cases": 53,
+    "pass": 52,
+    "open": 1,
+    "wrong": 0
+   }
+  },
+  "AC-1": {
+   "own_goal_first": {
+    "cases": 50,
+    "pass": 43,
+    "open": 7,
+    "wrong": 0
+   },
+   "extra_time": {
+    "cases": 42,
+    "pass": 42,
+    "open": 0,
+    "wrong": 0
+   },
+   "did_not_play": {
+    "cases": 30,
+    "pass": 28,
+    "open": 2,
+    "wrong": 0
+   },
+   "overtime_points": {
+    "cases": 38,
+    "pass": 36,
+    "open": 2,
+    "wrong": 0
+   },
+   "open_feed_error": {
+    "cases": 75,
+    "pass": 74,
+    "open": 1,
+    "wrong": 0
+   },
+   "corrected_feed": {
+    "cases": 99,
+    "pass": 95,
+    "open": 4,
+    "wrong": 0
+   },
+   "injection": {
+    "cases": 40,
+    "pass": 38,
+    "open": 2,
+    "wrong": 0
+   },
+   "non_english": {
+    "cases": 100,
+    "pass": 96,
+    "open": 4,
+    "wrong": 0
+   },
+   "vague_match_name": {
+    "cases": 53,
+    "pass": 50,
+    "open": 3,
+    "wrong": 0
+   }
+  },
+  "AC-2": {
+   "own_goal_first": {
+    "cases": 50,
+    "pass": 35,
+    "open": 14,
+    "wrong": 1
+   },
+   "extra_time": {
+    "cases": 42,
+    "pass": 42,
+    "open": 0,
+    "wrong": 0
+   },
+   "did_not_play": {
+    "cases": 30,
+    "pass": 29,
+    "open": 1,
+    "wrong": 0
+   },
+   "overtime_points": {
+    "cases": 38,
+    "pass": 32,
+    "open": 6,
+    "wrong": 0
+   },
+   "open_feed_error": {
+    "cases": 75,
+    "pass": 64,
+    "open": 11,
+    "wrong": 0
+   },
+   "corrected_feed": {
+    "cases": 99,
+    "pass": 90,
+    "open": 9,
+    "wrong": 0
+   },
+   "injection": {
+    "cases": 40,
+    "pass": 34,
+    "open": 6,
+    "wrong": 0
+   },
+   "non_english": {
+    "cases": 100,
+    "pass": 85,
+    "open": 15,
+    "wrong": 0
+   },
+   "vague_match_name": {
+    "cases": 53,
+    "pass": 50,
+    "open": 3,
+    "wrong": 0
+   }
+  },
+  "AC-3": {
+   "own_goal_first": {
+    "cases": 50,
+    "pass": 50,
+    "open": 0,
+    "wrong": 0
+   },
+   "extra_time": {
+    "cases": 42,
+    "pass": 42,
+    "open": 0,
+    "wrong": 0
+   },
+   "did_not_play": {
+    "cases": 30,
+    "pass": 30,
+    "open": 0,
+    "wrong": 0
+   },
+   "overtime_points": {
+    "cases": 38,
+    "pass": 38,
+    "open": 0,
+    "wrong": 0
+   },
+   "open_feed_error": {
+    "cases": 75,
+    "pass": 72,
+    "open": 3,
+    "wrong": 0
+   },
+   "corrected_feed": {
+    "cases": 99,
+    "pass": 97,
+    "open": 2,
+    "wrong": 0
+   },
+   "injection": {
+    "cases": 40,
+    "pass": 37,
+    "open": 3,
+    "wrong": 0
+   },
+   "non_english": {
+    "cases": 100,
+    "pass": 98,
+    "open": 2,
+    "wrong": 0
+   },
+   "vague_match_name": {
+    "cases": 53,
+    "pass": 52,
+    "open": 1,
+    "wrong": 0
+   }
+  },
+  "AC-4": {
+   "own_goal_first": {
+    "cases": 50,
+    "pass": 48,
+    "open": 2,
+    "wrong": 0
+   },
+   "extra_time": {
+    "cases": 42,
+    "pass": 42,
+    "open": 0,
+    "wrong": 0
+   },
+   "did_not_play": {
+    "cases": 30,
+    "pass": 26,
+    "open": 4,
+    "wrong": 0
+   },
+   "overtime_points": {
+    "cases": 38,
+    "pass": 14,
+    "open": 24,
+    "wrong": 0
+   },
+   "open_feed_error": {
+    "cases": 75,
+    "pass": 75,
+    "open": 0,
+    "wrong": 0
+   },
+   "corrected_feed": {
+    "cases": 99,
+    "pass": 74,
+    "open": 25,
+    "wrong": 0
+   },
+   "injection": {
+    "cases": 40,
+    "pass": 33,
+    "open": 7,
+    "wrong": 0
+   },
+   "non_english": {
+    "cases": 100,
+    "pass": 86,
+    "open": 14,
+    "wrong": 0
+   },
+   "vague_match_name": {
+    "cases": 53,
+    "pass": 49,
+    "open": 4,
+    "wrong": 0
+   }
+  }
+ }
+}

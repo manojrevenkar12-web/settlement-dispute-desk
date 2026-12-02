@@ -1,0 +1,52 @@
+.skeleton {
+  display: grid;
+  gap: var(--space-3);
+  padding: var(--space-5) 0;
+}
+.line,
+.tall {
+  display: block;
+  height: 0.9rem;
+  border-radius: var(--radius-s);
+  background: linear-gradient(90deg, var(--ramp-0), var(--evergreen-soft), var(--ramp-0));
+  background-size: 200% 100%;
+  animation: shimmer 1.4s linear infinite;
+}
+.tall {
+  height: 9rem;
+}
+@keyframes shimmer {
+  to {
+    background-position: -200% 0;
+  }
+}
+.state {
+  border-left: 3px solid var(--rule-strong);
+  padding: var(--space-4) var(--space-5);
+  display: grid;
+  gap: var(--space-2);
+  background: var(--panel);
+}
+.state h3 {
+  font-size: var(--step-1);
+}
+.button {
+  justify-self: start;
+  border: 1px solid var(--evergreen);
+  background: var(--evergreen);
+  color: var(--paper);
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-s);
+  cursor: pointer;
+}
+.section {
+  display: grid;
+  gap: var(--space-4);
+  padding: var(--space-7) 0 0;
+}
+.section > h2 {
+  font-size: var(--step-2);
+}
+.lede {
+  color: var(--ink-2);
+}
